@@ -221,7 +221,7 @@ footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);display
 .cover h1 .hl{color:var(--gold)}
 .cover-left>*:not(.buzz){position:relative;z-index:1}
 .buzz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-@media (max-width:600px){.cover-left{padding-bottom:120px!important}.buzz span{font-size:13px!important;top:auto!important}.buzz span:nth-child(n){display:none}.buzz span:nth-child(1),.buzz span:nth-child(3),.buzz span:nth-child(6),.buzz span:nth-child(8),.buzz span:nth-child(2){display:block}.buzz span:nth-child(1){left:4%!important;bottom:76px}.buzz span:nth-child(2){left:44%!important;bottom:84px}.buzz span:nth-child(3){left:72%!important;bottom:50px}.buzz span:nth-child(6){left:10%!important;bottom:28px}.buzz span:nth-child(8){left:46%!important;bottom:16px}}
+
 .buzz span{position:absolute;max-width:none;font-family:var(--mono);color:#3B4650;text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:drift0 8s ease-in-out infinite}
 .buzz span:nth-child(3n+2){animation-name:drift1}
 .buzz span:nth-child(3n){animation-name:drift2}
@@ -330,13 +330,13 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 .ghost-pill:hover{transform:translateY(-2px)}
 .hero-foot{justify-self:center;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#5E6A75}
 .hero .buzz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
-.hero .buzz span{position:absolute;font-family:var(--mono);color:rgba(190,200,207,.42);text-shadow:0 0 14px rgba(133,206,209,.28);text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:float0 15s ease-in-out infinite}
+.hero .buzz span{position:absolute;will-change:transform,opacity;font-family:var(--mono);color:rgba(200,210,216,.5);text-shadow:0 0 14px rgba(133,206,209,.3);text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:float0 15s ease-in-out infinite}
 .hero .buzz span:nth-child(3n+2){animation-name:float1}
 .hero .buzz span:nth-child(3n){animation-name:float2}
 @keyframes float0{0%,100%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(38px,-26px) rotate(3deg)}}
 @keyframes float1{0%,100%{transform:translate(0,0) rotate(4deg)}50%{transform:translate(-34px,22px) rotate(-2deg)}}
 @keyframes float2{0%,100%{transform:translate(0,0)}33%{transform:translate(24px,28px) rotate(-4deg)}66%{transform:translate(-28px,-14px) rotate(3deg)}}
-@media (max-width:700px){.hero .buzz span{font-size:14px!important}.hero .buzz span:nth-child(4),.hero .buzz span:nth-child(7),.hero .buzz span:nth-child(9){display:none}.hero .buzz span:nth-child(1){left:4%!important;top:18%!important}.hero .buzz span:nth-child(2){left:42%!important;top:21%!important}.hero .buzz span:nth-child(3){left:72%!important;top:16.5%!important}.hero .buzz span:nth-child(6){left:5%!important;top:80%!important}.hero .buzz span:nth-child(5){left:50%!important;top:79%!important}.hero .buzz span:nth-child(8){left:14%!important;top:87%!important}.hero .buzz span:nth-child(10){left:56%!important;top:86.5%!important}.hero-top{flex-direction:column;gap:12px}.hero-name{order:-1}.mini-nav{justify-content:center}.hero-main{padding-block:64px 72px;gap:18px}.kicker{letter-spacing:.26em;font-size:12px}.pill,.ghost-pill{padding:13px 20px;font-size:12.5px;letter-spacing:.1em}.hero-foot{font-size:10.5px;letter-spacing:.2em;text-align:center}}
+@media (max-width:700px){.hero .buzz span{font-size:14px!important}.hero-top{flex-direction:column;gap:12px}.hero-name{order:-1}.mini-nav{justify-content:center}.hero-main{padding-block:64px 72px;gap:18px}.kicker{letter-spacing:.26em;font-size:12px}.pill,.ghost-pill{padding:13px 20px;font-size:12.5px;letter-spacing:.1em}.hero-foot{font-size:10.5px;letter-spacing:.2em;text-align:center}}
 /* services */
 .svc-sec{padding-block:96px 0;display:grid;gap:26px}
 .svc-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
@@ -353,7 +353,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 
 <div id="site">
 <header class="hero">
-  <div class="buzz" aria-hidden="true"><span style="left:6%;top:13%;font-size:22px;animation-duration:14s;animation-delay:-0s">unified</span><span style="left:30%;top:9%;font-size:26px;animation-duration:17s;animation-delay:-3s">AI-powered</span><span style="left:58%;top:14%;font-size:20px;animation-duration:13s;animation-delay:-6s">next-gen</span><span style="left:76%;top:8%;font-size:20px;animation-duration:19s;animation-delay:-2s">single pane of glass</span><span style="left:86%;top:24%;font-size:21px;animation-duration:15s;animation-delay:-8s">best-in-class</span><span style="left:4%;top:78%;font-size:22px;animation-duration:16s;animation-delay:-5s">holistic</span><span style="left:24%;top:88%;font-size:20px;animation-duration:18s;animation-delay:-1s">end-to-end</span><span style="left:48%;top:84%;font-size:24px;animation-duration:14s;animation-delay:-9s">cutting-edge</span><span style="left:70%;top:90%;font-size:19px;animation-duration:17s;animation-delay:-4s">frictionless</span><span style="left:84%;top:74%;font-size:21px;animation-duration:15s;animation-delay:-7s">game-changing</span></div>
+  <div class="buzz" aria-hidden="true"><span style="left:0;top:0;font-size:22px">Next-generation</span><span style="left:0;top:0;font-size:24px">Cutting-edge</span><span style="left:0;top:0;font-size:26px">AI-powered</span><span style="left:0;top:0;font-size:19px">Robust</span><span style="left:0;top:0;font-size:20px">Comprehensive</span><span style="left:0;top:0;font-size:22px">Holistic</span><span style="left:0;top:0;font-size:21px">Seamless</span><span style="left:0;top:0;font-size:19px">Empower</span><span style="left:0;top:0;font-size:20px">Leverage</span><span style="left:0;top:0;font-size:18px">Harness</span><span style="left:0;top:0;font-size:21px">Unlock</span><span style="left:0;top:0;font-size:23px">Transform</span><span style="left:0;top:0;font-size:20px">Accelerate</span><span style="left:0;top:0;font-size:19px">Unparalleled</span><span style="left:0;top:0;font-size:22px">Best-in-class</span><span style="left:0;top:0;font-size:21px">Industry-leading</span><span style="left:0;top:0;font-size:20px">Future-proof</span><span style="left:0;top:0;font-size:18px">Evolving threat landscape</span><span style="left:0;top:0;font-size:19px">Full visibility</span><span style="left:0;top:0;font-size:19px">Digital transformation</span><span style="left:0;top:0;font-size:24px">Unified</span><span style="left:0;top:0;font-size:20px">Single pane of glass</span><span style="left:0;top:0;font-size:19px">End-to-end</span><span style="left:0;top:0;font-size:18px">Frictionless</span><span style="left:0;top:0;font-size:21px">Game-changing</span><span style="left:0;top:0;font-size:20px">Military-grade</span><span style="left:0;top:0;font-size:22px">AI-native</span><span style="left:0;top:0;font-size:18px">Paradigm shift</span><span style="left:0;top:0;font-size:20px">Revolutionary</span><span style="left:0;top:0;font-size:19px">Synergy</span></div>
   <div class="hero-top">
     <span class="hero-name">Sara Behar</span>
     <nav class="mini-nav" aria-label="Sections">
@@ -810,5 +810,49 @@ function buildPage(){
 </script>
 
 
+<script id="buzz-sweep">
+/* Crossed-out buzzwords sweep across the hero like the trivia icons: as if thrown by an unseen mirror ball
+   turning above the screen. They fade in at one edge, glide across, squash and fade at the other,
+   and fade out whenever they pass near the text. */
+(() => {
+  const hero = document.querySelector('.hero'), layer = hero && hero.querySelector('.buzz');
+  if (!layer || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const els = [...layer.querySelectorAll('span')], n = els.length;
+  const items = els.map((el, k) => ({ el, v: .06 + ((k * 7) % n) / n * .88, lon: k * 2 * Math.PI / n + (k % 2 ? Math.PI / n : 0) + .4, tw: Math.random() * 6.28, w: 0 }));
+  els.forEach(el => { el.style.left = '0'; el.style.top = '0'; el.style.animation = 'none'; el.style.opacity = '0'; });
+  let keep = [], W = 0, H = 0, spin = 0, last = 0, visible = true;
+  function measure(){
+    W = hero.clientWidth; H = hero.clientHeight; const o = hero.getBoundingClientRect(), small = W < 700, pad = small ? 8 : 22;
+    keep = [];
+    const add = r => { if (r.width > 4) keep.push([r.left - o.left - pad, r.top - o.top - pad, r.right - o.left + pad, r.bottom - o.top + pad]); };
+    const h1 = hero.querySelector('h1');
+    if (h1){ const rg = document.createRange(); rg.selectNodeContents(h1); for (const r of rg.getClientRects()) add(r); }
+    hero.querySelectorAll('.kicker,.hero-sub,.hero-cta,.hero-top,.hero-foot,.grad-rule').forEach(e => add(e.getBoundingClientRect()));
+    items.forEach(b => { b.w = b.el.offsetWidth; b.h = b.el.offsetHeight; });
+  }
+  measure(); addEventListener('resize', measure); setInterval(measure, 2000);
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) requestAnimationFrame(tick); }).observe(hero);
+  function tick(t){
+    if (!visible) return;
+    const dt = last ? Math.min(t - last, 50) : 16; last = t; spin += dt * .00016;
+    for (const b of items){
+      const lon = b.lon + spin, facing = Math.cos(lon);
+      if (facing < .15){ b.el.style.opacity = '0'; continue; }
+      const cx = W / 2 + Math.sin(lon) * W * (.52 + b.v * .2), cy = H * (.04 + b.v * .9);
+      const x0 = cx - b.w / 2, y0 = cy - b.h / 2, x1 = x0 + b.w, y1 = y0 + b.h;
+      let clear = 1;
+      for (const k of keep){
+        const dx = Math.max(k[0] - x1, 0, x0 - k[2]), dy = Math.max(k[1] - y1, 0, y0 - k[3]), d = Math.hypot(dx, dy);
+        clear = Math.min(clear, d === 0 ? 0 : Math.min(1, d / (W < 700 ? 20 : 45)));
+      }
+      const tw = .75 + .25 * Math.sin(t * .0025 + b.tw);
+      b.el.style.opacity = (Math.min(1, (facing - .15) * 2.2) * tw * clear).toFixed(3);
+      b.el.style.transform = `translate(${x0.toFixed(1)}px,${y0.toFixed(1)}px) scaleX(${(.55 + facing * .45).toFixed(3)})`;
+    }
+    requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+})();
+</script>
 </body>
 </html>
