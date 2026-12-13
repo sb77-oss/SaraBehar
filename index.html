@@ -429,6 +429,21 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
 .step-n{font-family:var(--display);font-weight:800;font-size:15px;color:#07090C;background:#85CED1;width:28px;height:28px;border-radius:50%;display:grid;place-items:center}
 .mid-cta{display:flex}
 .svc-x{display:block;margin-top:6px;font-size:13px;color:#6E7B87}
+
+/* motion: the cut, applied to the work */
+.edit .tracked del{text-decoration:none}
+.edit .tracked del .cut{background:linear-gradient(#8B3DFF,#8B3DFF) no-repeat 0 58%/100% 1.5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kicker .kick-s::after{transform-origin:left center}
+@media (prefers-reduced-motion:no-preference){
+  .desk.armed .edit.on .tracked del .cut{background-size:0 1.5px}
+  .desk.armed:not(.inview) .edit.on .tracked ins{opacity:0}
+  .desk.armed.inview .edit.on .tracked del .cut{animation:cutdraw .8s .25s cubic-bezier(.3,.7,.3,1) forwards}
+  .desk.armed.inview .edit.on .tracked ins{display:inline-block;animation:insin .55s 1.05s ease-out both}
+  .kicker .kick-s::after{animation:cutdraw-x .6s 1s cubic-bezier(.3,.7,.3,1) both}
+}
+@keyframes cutdraw{to{background-size:100% 1.5px}}
+@keyframes cutdraw-x{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes insin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 </style>
 
 <div id="site">
@@ -834,6 +849,26 @@ function buildPage(){
 </script>
 
 
+<script id="motion">
+(() => {
+  document.querySelectorAll('.edit .tracked del').forEach(d => { const c = document.createElement('span'); c.className = 'cut'; while (d.firstChild) c.append(d.firstChild); d.append(c); });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const desk = document.getElementById('desk');
+  if (desk){ desk.classList.add('armed'); new IntersectionObserver((es, o) => { if (es[0].isIntersecting){ desk.classList.add('inview'); o.disconnect(); } }, { threshold: .35 }).observe(desk); }
+  const nums = [...document.querySelectorAll('.stats-3 .num')];
+  const box = document.querySelector('.stats-3');
+  if (box && nums.length){
+    const goal = nums.map(n => +n.textContent); nums.forEach(n => n.textContent = '0');
+    new IntersectionObserver((es, o) => {
+      if (!es[0].isIntersecting) return; o.disconnect();
+      const t0 = performance.now(), dur = 1100;
+      const step = t => { const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        nums.forEach((n, i) => n.textContent = Math.round(goal[i] * e)); if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    }, { threshold: .5 }).observe(box);
+  }
+})();
+</script>
 <script id="buzz-sweep">
 /* Crossed-out buzzwords sweep across the hero like the trivia icons: as if thrown by an unseen mirror ball
    turning above the screen. They fade in at one edge, glide across, squash and fade at the other,
