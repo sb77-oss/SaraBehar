@@ -86,6 +86,7 @@ p{margin:0}
 .tabs button{font:500 14px var(--body);border:0;background:transparent;color:var(--ink);padding:8px 16px;border-radius:999px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
 .pitch{font-family:var(--body);font-weight:400;font-size:clamp(19px,1.8vw,23px);line-height:1.55;max-width:48ch;color:#C9D3D9}
+.pitch-2{margin-top:-8px;color:var(--ink)}.pitch-2 strong{color:var(--pencil);font-weight:600}
 .strengths{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .strengths li{font-family:var(--mono);font-size:12.5px;padding:5px 11px;border-radius:4px;border:1px solid var(--rule);background:var(--sheet)}
 
@@ -219,7 +220,7 @@ p{margin:0}
 .bring-col li{font-size:16px;line-height:1.4;color:#E8ECEF;padding-left:16px;position:relative}
 .bring-col li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
 @media (max-width:860px){.bring{grid-template-columns:1fr}.bring-col+.bring-col{border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
-#desk .edits{position:relative;background:radial-gradient(70% 90% at 12% 0%,rgba(133,206,209,.14),transparent 65%),radial-gradient(60% 90% at 95% 100%,rgba(139,61,255,.18),transparent 65%),linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.12);border-radius:22px;box-shadow:0 0 0 1px rgba(133,206,209,.04),0 30px 80px -30px rgba(139,61,255,.45),0 0 60px -20px rgba(133,206,209,.25)}
+#desk .edits{position:relative;background:radial-gradient(70% 90% at 12% 0%,rgba(133,206,209,.14),transparent 65%),radial-gradient(60% 90% at 95% 100%,rgba(139,61,255,.18),transparent 65%),linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.12);border-radius:22px}
 .contact-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .contact-row code{font-family:var(--mono);font-size:15px;background:var(--sheet);border:1px solid var(--rule);padding:10px 14px;border-radius:6px;user-select:all}
 footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -349,9 +350,13 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 .pill:hover{transform:translateY(-2px);box-shadow:0 0 38px rgba(133,206,209,.55)}
 .ghost-pill{color:#E8ECEF;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02))}
 .ghost-pill:hover{transform:translateY(-2px)}
-.hero-foot{justify-self:center;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#5E6A75}
+.hero-foot{justify-self:center;text-align:center;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#5E6A75}
 .hero .buzz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
-.hero .buzz span{position:absolute;will-change:transform,opacity;font-family:var(--mono);color:rgba(200,210,216,.5);text-shadow:0 0 14px rgba(133,206,209,.3);text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:float0 15s ease-in-out infinite}
+.hero .buzz span{position:absolute;will-change:transform,opacity;font-family:var(--mono);color:rgba(200,210,216,.5);text-shadow:0 0 14px rgba(133,206,209,.3);white-space:nowrap;animation:float0 15s ease-in-out infinite}
+.hero .buzz span::after{content:"";position:absolute;left:-3px;right:-3px;top:54%;height:2px;border-radius:2px;background:#8B3DFF;box-shadow:0 0 8px rgba(139,61,255,.6);transform:scaleX(var(--cut,1));transform-origin:left center}
+.kicker .kick-s{text-decoration:none;position:relative;opacity:.7}.kicker .kick-s::after{content:"";position:absolute;left:-2px;right:-2px;top:52%;height:2px;background:#8B3DFF}
+.buzz-cap{display:block;margin-bottom:12px;font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.04em;text-transform:none;color:#AEB8C1}
+.buzz-cap s{text-decoration:none;position:relative;color:#7E8A95}.buzz-cap s::after{content:"";position:absolute;left:-2px;right:-2px;top:54%;height:2px;background:#8B3DFF}
 .hero .buzz span:nth-child(3n+2){animation-name:float1}
 .hero .buzz span:nth-child(3n){animation-name:float2}
 @keyframes float0{0%,100%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(38px,-26px) rotate(3deg)}}
@@ -375,6 +380,33 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 @media (max-width:760px){.svc-one{grid-template-columns:1fr;padding:6px 0}.svc-opt{padding:26px}.svc-opt+.svc-opt{border-left:0;border-top:1px solid rgba(255,255,255,.12)}}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.btn:hover{transform:none}}
+
+/* editorial pass: no rail labels, no spaced caps, fewer glows */
+.sec{grid-template-columns:minmax(0,1fr);padding-block:112px 0}
+.sec>.body{max-width:900px}
+.sec h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08;max-width:22ch}
+.sec-head{display:grid;gap:10px}.sec-head h2{font-family:var(--display);font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08}
+.sec-sub{font-size:18px;color:#AEB8C1}
+.svc-sec{padding-block:112px 0}
+.stats-3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;border-top:1px solid var(--rule);padding-top:28px}
+.stats-3 .num{font-weight:800;font-size:clamp(56px,7vw,88px);letter-spacing:-.04em;color:#F4F7F8}
+.stats-3 .lbl{color:#AEB8C1;max-width:26ch}
+@media (max-width:640px){.stats-3{grid-template-columns:1fr;gap:22px}}
+.launch-copy{color:#8A97A3;font-size:15px}
+.aside{color:#8A97A3;font-size:16px;max-width:60ch;border-top:1px solid var(--rule);padding-top:18px}
+.kicker{font-family:var(--body);font-weight:500;font-size:17px;letter-spacing:0;text-transform:none;color:#AEB8C1}
+.kicker .kick-s{opacity:1;color:#7E8A95}
+.hero-foot{font-family:var(--body);font-weight:400;font-size:14px;letter-spacing:0;text-transform:none;color:#6E7B87}
+.hero-name{font-size:17px;letter-spacing:-.01em;text-transform:none;color:#E8ECEF}
+.mini-nav a{font-family:var(--body);font-size:14px;letter-spacing:0;text-transform:none;color:#AEB8C1}
+.pill,.ghost-pill{font-family:var(--body);font-weight:600;font-size:15px;letter-spacing:0;text-transform:none}
+.pill{background:#85CED1;box-shadow:none}.pill:hover{box-shadow:none}
+.hero h1 .hl{text-shadow:none}
+.hero .buzz span{text-shadow:none}.hero .buzz span::after{box-shadow:none}
+.press-k,.how-k,.bring-k{font-family:var(--body);font-weight:600;font-size:15px;letter-spacing:0;text-transform:none;color:#85CED1}
+.how-k{font-family:var(--display);font-weight:700;font-size:19px;color:#E8ECEF}
+.press,.how-i{background:none;border-radius:14px}
+@media (max-width:700px){.kicker{font-size:15px;letter-spacing:0}.hero-foot{font-size:13px;letter-spacing:0}.sec,.svc-sec{padding-block:80px 0}}
 </style>
 
 <div id="site">
@@ -383,22 +415,37 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
   <div class="hero-top">
     <span class="hero-name">Sara Behar</span>
     <nav class="mini-nav" aria-label="Sections">
-      <a href="#services">Services</a><a href="#desk">Edits</a><a href="#launches">Launches</a><a href="#path">Path</a><a href="#contact">Contact</a>
+      <a href="#record">Track record</a><a href="#services">Services</a><a href="#desk">Edits</a><a href="#contact">Contact</a>
     </nav>
   </div>
   <div class="hero-main">
-    <span class="kicker">Narrative &amp; Communications</span>
+    <span class="kicker">You can do better than <s class="kick-s">buzzwords</s></span>
     <h1>I help security founders <span class="hl">explain</span> what they do.</h1>
     <p class="hero-sub">Before the market decides instead.</p>
-    <div class="grad-rule" aria-hidden="true"></div>
     <div class="hero-cta"><a class="pill" href="#contact">Let’s talk →</a><a class="ghost-pill" href="#services">What I do</a></div>
   </div>
-  <div class="hero-foot">For security startups, pre-seed to Series B</div>
+  <div class="hero-foot">Narrative &amp; communications for security and tech startups, pre-seed to Series B</div>
 </header>
 
 <div class="wrap">
+  <section class="sec rec" id="record" aria-labelledby="rec-h">
+    <div class="body">
+      <h2 id="rec-h">Sixteen security startups. Seven launches.</h2>
+      <div class="stats stats-3">
+        <div class="stat-i"><span class="num">16</span><span class="lbl">security startups I worked with, from pre-seed to early growth</span></div>
+        <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led the content, from positioning to press</span></div>
+        <div class="stat-i"><span class="num">6</span><span class="lbl">years at a cybersecurity venture capital firm</span></div>
+      </div>
+      <p class="pitch" id="pitch"></p>
+      <p class="pitch pitch-2">Six years inside a cybersecurity VC firm taught me how investors read a pitch and how CISOs read a homepage. <strong>I write for both.</strong></p>
+      <ul class="strengths" id="strengths" hidden></ul>
+      <p class="launch-copy">Across application security, data security, authorization, cloud security, detection and response, and AI security.</p>
+      <a class="press" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/"><span class="press-k">Published in TechCrunch, August 2023</span><span class="press-t">Enterprise spending on cybersecurity has changed, and vendors must adapt</span><span class="press-a">My column on a survey of Fortune 1000 CISOs. Read it →</span></a>
+    </div>
+  </section>
+
   <section class="svc-sec" id="services" aria-labelledby="svc-h">
-    <span class="kicker" id="svc-h">What I do · Pre-seed to Series B</span>
+    <div class="sec-head"><h2 id="svc-h">What I do</h2><p class="sec-sub">For security and tech startups, pre-seed to Series B.</p></div>
     <div class="svc-card svc-one">
       <div class="svc-opt">
         <h2>Product Marketing</h2>
@@ -424,22 +471,8 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
       <div class="how-i"><span class="how-k">Human-edited</span><p>AI handles the volume. I decide what’s worth keeping, so nothing reads like it came off a machine.</p></div>
     </div>
   </section>
-  <section class="sec" id="lens" aria-labelledby="lens-h">
-    <div class="rail"><span class="label">About</span></div>
-    <div class="body">
-      <h2 id="lens-h">What I bring</h2>
-      <p class="pitch" id="pitch"></p>
-      <ul class="strengths" id="strengths" hidden></ul>
-      <div class="bring">
-        <div class="bring-col"><span class="bring-k">Strategy</span><ul><li>Positioning &amp; messaging</li><li>Pivots &amp; repositioning</li><li>Brand voice for companies without one yet</li></ul></div>
-        <div class="bring-col"><span class="bring-k">Launch &amp; sales</span><ul><li>Launch content for seven companies</li><li>Website &amp; product copy</li><li>Customer &amp; sales materials</li><li>Investor &amp; pitch materials</li><li>Video scripts</li></ul></div>
-        <div class="bring-col"><span class="bring-k">Voice &amp; press</span><ul><li>Thought leadership &amp; executive ghostwriting</li><li>Press releases &amp; journalist briefings</li><li>Technical breakdowns of bugs &amp; fixes</li></ul></div>
-      </div>
-    </div>
-  </section>
 
   <section class="sec desk" id="desk" data-view="marked" aria-labelledby="desk-h">
-    <div class="rail"><span class="label">The edit desk</span></div>
     <div class="body">
       <div class="desk-top">
         <h2 id="desk-h">What an edit from me looks like</h2>
@@ -454,60 +487,17 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
   </section>
 
   <section class="sec" id="taste" aria-labelledby="taste-h">
-    <div class="rail"><span class="label">On taste</span></div>
     <div class="body">
       <h2 id="taste-h">I trained as a historian, which is the discipline of deciding what matters and what story to tell.</h2>
       <div class="essay">
         <p>With enough time and money, anyone can generate as much content as they like. But without taste, curation and editing, it will likely remain flat, generic and forgettable.</p>
-        <p>You can't put just anyone at the end of a machine and expect good work. Someone still has to know what to ask for, what to keep and what to cut. I use these tools every day, which is exactly how I know what they can't do on their own.</p>
+        <p>AI is my production team, not my thinking. It's trained on what's already been said. My job is to find what hasn't been: the story your category is missing, and the line people remember. That takes judgment, curiosity and a lot of listening. Speed is where AI comes in.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="sec" id="launches" aria-labelledby="launch-h">
-    <div class="rail"><span class="label">Track record · 2019–2025</span></div>
-    <div class="body">
-      <h2 id="launch-h">Sixteen companies, each with its own voice</h2>
-      <div class="stats">
-        <div class="stat-i"><span class="num">16</span><span class="lbl">portfolio companies I worked with</span></div>
-        <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led the content, from positioning to press</span></div>
-      </div>
-      <p class="launch-copy">At a cybersecurity venture capital firm I worked on communications for 16 portfolio companies, from pre-seed to early growth. For seven of them I led the launch content, including positioning, website content, customer materials, press materials, video scripts and thought leadership, across application security, data security, authorization, cloud security, detection and response, and AI security.</p>
-      <a class="press" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/"><span class="press-k">Published in TechCrunch · August 2023</span><span class="press-t">Enterprise spending on cybersecurity has changed, and vendors must adapt</span><span class="press-a">My column on a survey of Fortune 1000 CISOs. Read it →</span></a>
-    </div>
-  </section>
-
-  <section class="sec" id="path" aria-labelledby="path-h">
-    <div class="rail"><span class="label">Background</span></div>
-    <div class="body">
-      <h2 id="path-h">The path so far</h2>
-      <p class="lede">Every job, degree and internship, most recent first, including a few that don't usually make a CV.</p>
-      <div class="journey" id="journey">
-        <div class="track-wrap"><div class="track" id="track" role="tablist" aria-label="Stops on the path"></div></div>
-        <article class="stop" id="stop" role="tabpanel" aria-live="polite"></article>
-        <div class="nav">
-          <button class="btn ghost" id="prev" type="button">← Later</button>
-          <span class="count" id="stopcount"></span>
-          <button class="btn" id="next" type="button">Further back →</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="also-h">
-    <div class="rail"><span class="label">Also</span></div>
-    <div class="body">
-      <h2 id="also-h">For the record</h2>
-      <div class="also">
-        <div><h3>Education</h3><ul class="langs"><li>M.A. Government, Diplomacy &amp; Conflict, IDC Herzliya, magna cum laude</li><li>B.A. History &amp; Marketing, McGill</li><li>Civil Law Certificate, Université de Montréal</li></ul></div>
-        <div><h3>In TechCrunch</h3><p><a href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/">Enterprise spending on cybersecurity has changed, and vendors must adapt</a>. My August 2023 column analyzing a survey of Fortune 1000 CISOs.</p></div>
-        <div><h3>Languages</h3><ul class="langs"><li>English (native)</li><li>French (advanced)</li><li>Hebrew (intermediate)</li><li>Spanish (beginner)</li></ul></div>
-      </div>
+      <p class="aside">Before cybersecurity I was a disinformation and homeland security analyst. These days I also write and host a live trivia show in Tel Aviv.</p>
     </div>
   </section>
 
   <section class="sec" id="contact" aria-labelledby="contact-h">
-    <div class="rail"><span class="label">Contact</span></div>
     <div class="body">
       <h2 id="contact-h">Have something complicated to explain? Let’s talk.</h2>
       <div class="contact-row"><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><button class="btn ghost" id="copy" type="button">Copy email</button><span id="copied" class="status" aria-live="polite"></span></div>
@@ -675,6 +665,7 @@ function goTo(i, animate = true){
 }
 function renderPath(k){
   lensNow = k;
+  if (!document.getElementById("track")) return;
   if (!document.getElementById("track").children.length) buildTrack();
   goTo(stopIdx, false);
 }
@@ -831,7 +822,7 @@ function buildPage(){
   const hero = document.querySelector('.hero'), layer = hero && hero.querySelector('.buzz');
   if (!layer || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const els = [...layer.querySelectorAll('span')], n = els.length;
-  const items = els.map((el, k) => ({ el, v: .06 + ((k * 7) % n) / n * .88, lon: k * 2 * Math.PI / n + (k % 2 ? Math.PI / n : 0) + .4, tw: Math.random() * 6.28, w: 0 }));
+  const items = els.map((el, k) => ({ el, v: .06 + ((k * 7) % n) / n * .88, lon: k * 2 * Math.PI / n + (k % 2 ? Math.PI / n : 0) + .4, tw: Math.random() * 6.28, w: 0, age: 0 }));
   els.forEach(el => { el.style.left = '0'; el.style.top = '0'; el.style.animation = 'none'; el.style.opacity = '0'; });
   let keep = [], W = 0, H = 0, spin = 0, last = 0, visible = true;
   function measure(){
@@ -850,7 +841,8 @@ function buildPage(){
     const dt = last ? Math.min(t - last, 50) : 16; last = t; spin += dt * .00016;
     for (const b of items){
       const lon = b.lon + spin, facing = Math.cos(lon);
-      if (facing < .15){ b.el.style.opacity = '0'; continue; }
+      if (facing < .15){ b.el.style.opacity = '0'; b.age = 0; b.el.style.setProperty('--cut','0'); continue; }
+      b.age += dt; const cut = Math.max(0, Math.min(1, (b.age - 1400) / 550)); b.el.style.setProperty('--cut', (1 - Math.pow(1 - cut, 3)).toFixed(3));
       const cx = W / 2 + Math.sin(lon) * W * (.52 + b.v * .2), cy = H * (.04 + b.v * .9);
       const x0 = cx - b.w / 2, y0 = cy - b.h / 2, x1 = x0 + b.w, y1 = y0 + b.h;
       let clear = 1;
