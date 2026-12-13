@@ -199,6 +199,12 @@ p{margin:0}
 .also h3{font-size:22px;line-height:1.2}
 
 /* contact */
+.press{display:grid;gap:6px;max-width:720px;margin-top:6px;padding:22px 26px;border:1px solid rgba(255,255,255,.12);border-radius:20px;background:linear-gradient(160deg,rgba(133,206,209,.10),rgba(139,61,255,.06));text-decoration:none;transition:transform .2s,border-color .2s}
+.press:hover{transform:translateY(-2px);border-color:rgba(133,206,209,.45)}
+.press-k{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.press-t{font-family:var(--display);font-weight:800;font-size:clamp(20px,2.2vw,26px);line-height:1.2;letter-spacing:-.02em;color:#F4F7F8}
+.press-a{font-size:15px;color:var(--muted)}
+.mail{text-decoration:none}.mail code{cursor:pointer;color:#E8ECEF;transition:border-color .2s}.mail:hover code{border-color:var(--gold)}
 .contact-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .contact-row code{font-family:var(--mono);font-size:15px;background:var(--sheet);border:1px solid var(--rule);padding:10px 14px;border-radius:6px;user-select:all}
 footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -444,6 +450,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
         <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led the content, from positioning to press</span></div>
       </div>
       <p class="launch-copy">At a cybersecurity venture capital firm I worked on communications for 16 portfolio companies, from pre-seed to early growth. For seven of them I led the launch content, including positioning, website content, customer materials, press materials, video scripts and thought leadership, across application security, data security, authorization, cloud security, detection and response, and AI security.</p>
+      <a class="press" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/"><span class="press-k">Published in TechCrunch · August 2023</span><span class="press-t">Enterprise spending on cybersecurity has changed, and vendors must adapt</span><span class="press-a">My column on a survey of Fortune 1000 CISOs. Read it →</span></a>
     </div>
   </section>
 
@@ -479,8 +486,8 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
   <section class="sec" id="contact" aria-labelledby="contact-h">
     <div class="rail"><span class="label">Contact</span></div>
     <div class="body">
-      <h2 id="contact-h">Let's talk</h2>
-      <div class="contact-row"><code id="email">sarabehar77@gmail.com</code><button class="btn ghost" id="copy" type="button">Copy email</button><span id="copied" class="status" aria-live="polite"></span></div>
+      <h2 id="contact-h">Have something complicated to explain? Let’s talk.</h2>
+      <div class="contact-row"><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><button class="btn ghost" id="copy" type="button">Copy email</button><span id="copied" class="status" aria-live="polite"></span></div>
       <div class="cta">
         <a class="btn ghost" href="https://www.linkedin.com/in/sara-behar">LinkedIn</a>
         <span class="status" aria-live="polite"></span>
