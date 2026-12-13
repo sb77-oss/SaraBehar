@@ -6,19 +6,19 @@
 <meta name="description" content="Sara Behar: communications strategy, editing and research. Tel Aviv.">
 <meta property="og:title" content="Sara Behar">
 <meta property="og:description" content="I help security founders explain what they do. Communications strategy, editing and research. Tel Aviv.">
-<style>:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#101418}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>:root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#07090C}img{max-width:100%}[hidden]{display:none!important}</style>
 </head>
 <body>
 <title data-own>Sara Behar</title>
 <link data-own rel="preconnect" href="https://fonts.googleapis.com">
 <link data-own rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link data-own rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link data-own rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style id="site-style">
 :root{
   --measure:680px;
   /* Palette: #101418 · #151B20 · #E8ECEF · #8A97A3 · #85CED1 (Pantone 14-4812 Aqua Splash) */
-  --paper:#101418;
-  --sheet:#151B20;
+  --paper:#07090C;
+  --sheet:#0F1317;
   --ink:#E8ECEF;
   --muted:#8A97A3;
   --rule:#2C363F;
@@ -30,8 +30,8 @@
   --band:#1B2228;
   --sage:#85CED1;
   --gold:#85CED1;
-  --display:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --body:"Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display:"Inter Tight", "Helvetica Neue", Arial, sans-serif;
+  --body:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
   --cover:#0B0E11;
   --cover-ink:#E8ECEF;
@@ -43,7 +43,7 @@
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-body{background-color:var(--paper);background-image:linear-gradient(#161C21 1px,transparent 1px),linear-gradient(90deg,#161C21 1px,transparent 1px);background-size:48px 48px;color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;padding-inline:20px;padding-block:0 72px}
+body{background-color:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;padding-inline:20px;padding-block:0 72px}
 .wrap{max-width:1060px;margin:0 auto}
 a{color:var(--pencil);text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--pencil);outline-offset:3px;border-radius:6px}
@@ -222,7 +222,7 @@ footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);display
 .cover-left>*:not(.buzz){position:relative;z-index:1}
 .buzz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
 @media (max-width:600px){.cover-left{padding-bottom:120px!important}.buzz span{font-size:13px!important;top:auto!important}.buzz span:nth-child(n){display:none}.buzz span:nth-child(1),.buzz span:nth-child(3),.buzz span:nth-child(6),.buzz span:nth-child(8),.buzz span:nth-child(2){display:block}.buzz span:nth-child(1){left:4%!important;bottom:76px}.buzz span:nth-child(2){left:44%!important;bottom:84px}.buzz span:nth-child(3){left:72%!important;bottom:50px}.buzz span:nth-child(6){left:10%!important;bottom:28px}.buzz span:nth-child(8){left:46%!important;bottom:16px}}
-.buzz span{position:absolute;max-width:none;font-family:var(--mono);color:#3B4650;text-decoration:line-through;text-decoration-color:#E8615A;text-decoration-thickness:2px;white-space:nowrap;animation:drift0 8s ease-in-out infinite}
+.buzz span{position:absolute;max-width:none;font-family:var(--mono);color:#3B4650;text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:drift0 8s ease-in-out infinite}
 .buzz span:nth-child(3n+2){animation-name:drift1}
 .buzz span:nth-child(3n){animation-name:drift2}
 @keyframes drift0{0%,100%{transform:translate(0,0) rotate(-2deg)}50%{transform:translate(14px,-10px) rotate(1deg)}}
@@ -310,59 +310,89 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
   .nav .count{grid-column:1/-1;grid-row:1;text-align:center}
   .nav .btn{width:100%;justify-content:center;box-sizing:border-box}
 }
+
+/* sleek hero */
+.hero{position:relative;overflow:hidden;isolation:isolate;margin-inline:-20px;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:26px clamp(20px,4vw,56px) 28px;background:radial-gradient(55% 55% at 10% 12%,rgba(133,206,209,.22),transparent 70%),radial-gradient(50% 50% at 92% 88%,rgba(139,61,255,.20),transparent 70%),radial-gradient(40% 40% at 85% 15%,rgba(95,169,201,.12),transparent 70%),#07090C}
+.hero>.hero-top,.hero>.hero-main,.hero>.hero-foot{position:relative;z-index:2}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.hero-name{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#C9D6DC}
+.hero-main{align-self:center;justify-self:center;text-align:center;display:grid;justify-items:center;gap:22px;max-width:1080px;padding-block:40px}
+.kicker{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(46px,7.6vw,116px);line-height:.95;letter-spacing:-.04em;color:#F4F7F8;text-wrap:balance}
+.hero h1 .hl{color:#85CED1;text-shadow:0 0 32px rgba(133,206,209,.45)}
+.hero-sub{font-size:clamp(19px,2.1vw,28px);color:#AEB8C1}
+.grad-rule{width:220px;height:3px;border-radius:3px;background:linear-gradient(90deg,#85CED1,#5FA9C9 50%,#8B3DFF)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.pill,.ghost-pill{display:inline-flex;align-items:center;padding:15px 30px;border-radius:999px;font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.pill{background:linear-gradient(90deg,#85CED1,#5FA9C9);color:#07090C;box-shadow:0 0 26px rgba(133,206,209,.38)}
+.pill:hover{transform:translateY(-2px);box-shadow:0 0 38px rgba(133,206,209,.55)}
+.ghost-pill{color:#E8ECEF;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02))}
+.ghost-pill:hover{transform:translateY(-2px)}
+.hero-foot{justify-self:center;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#5E6A75}
+.hero .buzz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+.hero .buzz span{position:absolute;font-family:var(--mono);color:rgba(190,200,207,.42);text-shadow:0 0 14px rgba(133,206,209,.28);text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:float0 15s ease-in-out infinite}
+.hero .buzz span:nth-child(3n+2){animation-name:float1}
+.hero .buzz span:nth-child(3n){animation-name:float2}
+@keyframes float0{0%,100%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(38px,-26px) rotate(3deg)}}
+@keyframes float1{0%,100%{transform:translate(0,0) rotate(4deg)}50%{transform:translate(-34px,22px) rotate(-2deg)}}
+@keyframes float2{0%,100%{transform:translate(0,0)}33%{transform:translate(24px,28px) rotate(-4deg)}66%{transform:translate(-28px,-14px) rotate(3deg)}}
+@media (max-width:700px){.hero .buzz span{font-size:14px!important}.hero .buzz span:nth-child(4),.hero .buzz span:nth-child(7),.hero .buzz span:nth-child(9){display:none}.hero .buzz span:nth-child(1){left:4%!important;top:18%!important}.hero .buzz span:nth-child(2){left:42%!important;top:21%!important}.hero .buzz span:nth-child(3){left:72%!important;top:16.5%!important}.hero .buzz span:nth-child(6){left:5%!important;top:80%!important}.hero .buzz span:nth-child(5){left:50%!important;top:79%!important}.hero .buzz span:nth-child(8){left:14%!important;top:87%!important}.hero .buzz span:nth-child(10){left:56%!important;top:86.5%!important}.hero-top{flex-direction:column;gap:12px}.hero-name{order:-1}.mini-nav{justify-content:center}.hero-main{padding-block:64px 72px;gap:18px}.kicker{letter-spacing:.26em;font-size:12px}.pill,.ghost-pill{padding:13px 20px;font-size:12.5px;letter-spacing:.1em}.hero-foot{font-size:10.5px;letter-spacing:.2em;text-align:center}}
+/* services */
+.svc-sec{padding-block:96px 0;display:grid;gap:26px}
+.svc-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.svc-card{border:1px solid rgba(255,255,255,.12);border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.015));padding:34px;display:grid;gap:12px;align-content:start}
+.svc-card h2{font-family:var(--display);font-weight:800;font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;color:#F4F7F8}
+.svc-card .svc-lead{font-size:16px;color:var(--gold)}
+.svc-card ul{list-style:none;margin:10px 0 0;padding:0;display:grid}
+.svc-card li{display:grid;gap:4px;padding:16px 0;border-top:1px solid rgba(255,255,255,.1)}
+.svc-card .svc-name{font-family:var(--display);font-weight:700;font-size:18px;color:#E8ECEF}
+.svc-card .svc-d{font-size:15px;color:var(--muted)}
+@media (max-width:760px){.svc-cards{grid-template-columns:1fr}.svc-card{padding:26px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.btn:hover{transform:none}}
 </style>
 
 <div id="site">
-<div class="cover">
-  <div class="cover-left">
-    <div class="buzz" aria-hidden="true"><span style="left:58%;top:7%;font-size:17px;animation-duration:7s;animation-delay:-0s">unified</span><span style="left:20%;top:14%;font-size:19px;animation-duration:9s;animation-delay:-1.2s">AI-powered</span><span style="left:76%;top:30%;font-size:16px;animation-duration:8s;animation-delay:-0.6s">next-gen</span><span style="left:71%;top:42%;font-size:16px;animation-duration:7.5s;animation-delay:-1.6s">best-in-class</span><span style="left:34%;top:88%;font-size:15px;animation-duration:10s;animation-delay:-2s">single pane of glass</span><span style="left:78%;top:55%;font-size:16px;animation-duration:8.5s;animation-delay:-0.3s">holistic</span><span style="left:76%;top:67%;font-size:15px;animation-duration:9.5s;animation-delay:-2.4s">end-to-end</span><span style="left:60%;top:80%;font-size:17px;animation-duration:7s;animation-delay:-1s">cutting-edge</span><span style="left:4%;top:94%;font-size:15px;animation-duration:11s;animation-delay:-0.8s">frictionless</span><span style="left:62%;top:95%;font-size:15px;animation-duration:8s;animation-delay:-2.8s">game-changing</span></div>
-    <span class="eyebrow">Sara Behar</span>
-    <div class="cover-main">
-      <h1>I help security founders <span class="hl">explain</span> what they do.</h1>
-      <p class="cover-sub">Before the market decides instead.</p>
-    </div>
-    <div class="cover-foot">
-      <div class="cta">
-        <a class="btn outline" href="#contact">Email me</a>
-        <span class="status" aria-live="polite"></span>
-      </div>
-      <span class="eyebrow">Product Marketing · Thought Leadership</span>
-    </div>
-  </div>
-  <div class="cover-right">
+<header class="hero">
+  <div class="buzz" aria-hidden="true"><span style="left:6%;top:13%;font-size:22px;animation-duration:14s;animation-delay:-0s">unified</span><span style="left:30%;top:9%;font-size:26px;animation-duration:17s;animation-delay:-3s">AI-powered</span><span style="left:58%;top:14%;font-size:20px;animation-duration:13s;animation-delay:-6s">next-gen</span><span style="left:76%;top:8%;font-size:20px;animation-duration:19s;animation-delay:-2s">single pane of glass</span><span style="left:86%;top:24%;font-size:21px;animation-duration:15s;animation-delay:-8s">best-in-class</span><span style="left:4%;top:78%;font-size:22px;animation-duration:16s;animation-delay:-5s">holistic</span><span style="left:24%;top:88%;font-size:20px;animation-duration:18s;animation-delay:-1s">end-to-end</span><span style="left:48%;top:84%;font-size:24px;animation-duration:14s;animation-delay:-9s">cutting-edge</span><span style="left:70%;top:90%;font-size:19px;animation-duration:17s;animation-delay:-4s">frictionless</span><span style="left:84%;top:74%;font-size:21px;animation-duration:15s;animation-delay:-7s">game-changing</span></div>
+  <div class="hero-top">
+    <span class="hero-name">Sara Behar</span>
     <nav class="mini-nav" aria-label="Sections">
-      <a href="#desk">Edits</a><a href="#taste">Taste</a><a href="#launches">Launches</a><a href="#path">Path</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#desk">Edits</a><a href="#launches">Launches</a><a href="#path">Path</a><a href="#contact">Contact</a>
     </nav>
-    <div class="svc">
-      <span class="label">What I do</span>
-      <div class="svc-group">
-        <h2 class="svc-h">Product Marketing</h2>
+  </div>
+  <div class="hero-main">
+    <span class="kicker">Narrative &amp; Communications</span>
+    <h1>I help security founders <span class="hl">explain</span> what they do.</h1>
+    <p class="hero-sub">Before the market decides instead.</p>
+    <div class="grad-rule" aria-hidden="true"></div>
+    <div class="hero-cta"><a class="pill" href="#contact">Let’s talk →</a><a class="ghost-pill" href="#services">What I do</a></div>
+  </div>
+  <div class="hero-foot">Product Marketing · Thought Leadership</div>
+</header>
+
+<div class="wrap">
+  <section class="svc-sec" id="services" aria-labelledby="svc-h">
+    <span class="kicker" id="svc-h">What I do</span>
+    <div class="svc-cards">
+      <article class="svc-card">
+        <h2>Product Marketing</h2>
         <p class="svc-lead">Make the product make sense to buyers, investors and journalists.</p>
-        <ul class="svc-list">
+        <ul>
           <li><span class="svc-name">Product narrative &amp; communications</span><span class="svc-d">Positioning and messaging, so your website, deck and sales team all tell the same story.</span></li>
           <li><span class="svc-name">Product launches</span><span class="svc-d">Funding announcements and launches out of stealth, from messaging to press release to website copy.</span></li>
         </ul>
-      </div>
-      <div class="svc-group">
-        <h2 class="svc-h">Thought Leadership</h2>
+      </article>
+      <article class="svc-card">
+        <h2>Thought Leadership</h2>
         <p class="svc-lead">Get founders heard as experts, in their own voice.</p>
-        <ul class="svc-list">
+        <ul>
           <li><span class="svc-name">Ghostwriting</span><span class="svc-d">Bylined articles, op-eds and LinkedIn posts, built from interviews with the founder.</span></li>
           <li><span class="svc-name">Editing</span><span class="svc-d">Structural and line edits on decks, sites and reports, so the point lands on first read.</span></li>
           <li><span class="svc-name">Interview &amp; speech prep</span><span class="svc-d">Talking points, Q&amp;A prep and speeches for press interviews, panels and conference stages.</span></li>
         </ul>
-      </div>
+      </article>
     </div>
-    <div class="path-mini">
-      <div class="pm-top"><span class="label">The path so far, since 1992</span></div>
-      <div class="pm-track" id="pm-track"></div>
-      <a class="pm-link" href="#path">Take a trip back in time →</a>
-    </div>
-  </div>
-</div>
-
-<div class="wrap">
+  </section>
   <section class="sec" id="lens" aria-labelledby="lens-h">
     <div class="rail"><span class="label">About</span></div>
     <div class="body">
@@ -706,7 +736,7 @@ document.getElementById("copy").addEventListener("click", () => {
 
 
 /* Owner-only edit mode: click any text, retype it, save a new version of the page */
-const RESET = ":root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#101418}img{max-width:100%}[hidden]{display:none!important}";
+const RESET = ":root{color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#07090C}img{max-width:100%}[hidden]{display:none!important}";
 function buildPage(){
   const tpl = document.createElement("template");
   tpl.innerHTML = PRISTINE.site;
