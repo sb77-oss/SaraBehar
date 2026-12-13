@@ -350,9 +350,12 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 .pill:hover{transform:translateY(-2px);box-shadow:0 0 38px rgba(133,206,209,.55)}
 .ghost-pill{color:#E8ECEF;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02))}
 .ghost-pill:hover{transform:translateY(-2px)}
-.hero-foot{justify-self:center;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#5E6A75}
+.hero-foot{justify-self:center;text-align:center;font-family:var(--display);font-weight:600;font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:#5E6A75}
 .hero .buzz{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:1}
-.hero .buzz span{position:absolute;will-change:transform,opacity;font-family:var(--mono);color:rgba(200,210,216,.5);text-shadow:0 0 14px rgba(133,206,209,.3);text-decoration:line-through;text-decoration-color:#8B3DFF;text-decoration-thickness:2px;white-space:nowrap;animation:float0 15s ease-in-out infinite}
+.hero .buzz span{position:absolute;will-change:transform,opacity;font-family:var(--mono);color:rgba(200,210,216,.5);text-shadow:0 0 14px rgba(133,206,209,.3);white-space:nowrap;animation:float0 15s ease-in-out infinite}
+.hero .buzz span::after{content:"";position:absolute;left:-3px;right:-3px;top:54%;height:2px;border-radius:2px;background:#8B3DFF;box-shadow:0 0 8px rgba(139,61,255,.6);transform:scaleX(var(--cut,1));transform-origin:left center}
+.buzz-cap{display:block;margin-bottom:12px;font-family:var(--mono);font-weight:400;font-size:13px;letter-spacing:.04em;text-transform:none;color:#AEB8C1}
+.buzz-cap s{text-decoration:none;position:relative;color:#7E8A95}.buzz-cap s::after{content:"";position:absolute;left:-2px;right:-2px;top:54%;height:2px;background:#8B3DFF}
 .hero .buzz span:nth-child(3n+2){animation-name:float1}
 .hero .buzz span:nth-child(3n){animation-name:float2}
 @keyframes float0{0%,100%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(38px,-26px) rotate(3deg)}}
@@ -394,7 +397,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
     <div class="grad-rule" aria-hidden="true"></div>
     <div class="hero-cta"><a class="pill" href="#contact">Let’s talk →</a><a class="ghost-pill" href="#services">What I do</a></div>
   </div>
-  <div class="hero-foot">For security startups, pre-seed to Series B</div>
+  <div class="hero-foot"><span class="buzz-cap">You can do better than <s>buzzwords</s></span>For security startups, pre-seed to Series B</div>
 </header>
 
 <div class="wrap">
@@ -833,7 +836,7 @@ function buildPage(){
   const hero = document.querySelector('.hero'), layer = hero && hero.querySelector('.buzz');
   if (!layer || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const els = [...layer.querySelectorAll('span')], n = els.length;
-  const items = els.map((el, k) => ({ el, v: .06 + ((k * 7) % n) / n * .88, lon: k * 2 * Math.PI / n + (k % 2 ? Math.PI / n : 0) + .4, tw: Math.random() * 6.28, w: 0 }));
+  const items = els.map((el, k) => ({ el, v: .06 + ((k * 7) % n) / n * .88, lon: k * 2 * Math.PI / n + (k % 2 ? Math.PI / n : 0) + .4, tw: Math.random() * 6.28, w: 0, age: 0 }));
   els.forEach(el => { el.style.left = '0'; el.style.top = '0'; el.style.animation = 'none'; el.style.opacity = '0'; });
   let keep = [], W = 0, H = 0, spin = 0, last = 0, visible = true;
   function measure(){
@@ -852,7 +855,8 @@ function buildPage(){
     const dt = last ? Math.min(t - last, 50) : 16; last = t; spin += dt * .00016;
     for (const b of items){
       const lon = b.lon + spin, facing = Math.cos(lon);
-      if (facing < .15){ b.el.style.opacity = '0'; continue; }
+      if (facing < .15){ b.el.style.opacity = '0'; b.age = 0; b.el.style.setProperty('--cut','0'); continue; }
+      b.age += dt; const cut = Math.max(0, Math.min(1, (b.age - 1400) / 550)); b.el.style.setProperty('--cut', (1 - Math.pow(1 - cut, 3)).toFixed(3));
       const cx = W / 2 + Math.sin(lon) * W * (.52 + b.v * .2), cy = H * (.04 + b.v * .9);
       const x0 = cx - b.w / 2, y0 = cy - b.h / 2, x1 = x0 + b.w, y1 = y0 + b.h;
       let clear = 1;
