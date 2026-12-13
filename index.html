@@ -385,6 +385,13 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 .sec{grid-template-columns:minmax(0,1fr);padding-block:112px 0}
 .sec>.body{max-width:none;gap:28px}
 .sec .pitch,.sec .launch-copy,.sec .essay,.sec .aside,#desk .fine{max-width:66ch}
+/* one column: every block shares the same left and right edge */
+.wrap{max-width:820px}
+.sec .pitch,.sec .launch-copy,.sec .essay,.sec .aside,#desk .fine,.sec h2,.sec-head h2,.essay p{max-width:none}
+.essay p{font-size:18px}
+.svc-opt{padding:32px}
+.wrap .sec h2{max-width:none}
+.wrap .svc-card h2{font-size:clamp(26px,2.6vw,32px);line-height:1.1}
 .press,.stats-3,#desk .edits,.desk-top{max-width:none;width:100%}
 .contact-row{gap:12px}
 footer .fine:last-child{display:none}
@@ -434,7 +441,7 @@ footer .fine:last-child{display:none}
 <div class="wrap">
   <section class="sec rec" id="record" aria-labelledby="rec-h">
     <div class="body">
-      <h2 id="rec-h">Sixteen security startups. Seven launches.</h2>
+      <h2 id="rec-h">Sixteen security startups.<br>Seven launches.</h2>
       <div class="stats stats-3">
         <div class="stat-i"><span class="num">16</span><span class="lbl">security startups I worked with, from pre-seed to early growth</span></div>
         <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led the content, from positioning to press</span></div>
