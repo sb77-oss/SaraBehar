@@ -383,7 +383,11 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 
 /* editorial pass: no rail labels, no spaced caps, fewer glows */
 .sec{grid-template-columns:minmax(0,1fr);padding-block:112px 0}
-.sec>.body{max-width:900px}
+.sec>.body{max-width:none;gap:28px}
+.sec .pitch,.sec .launch-copy,.sec .essay,.sec .aside,#desk .fine{max-width:66ch}
+.press,.stats-3,#desk .edits,.desk-top{max-width:none;width:100%}
+.contact-row{gap:12px}
+footer .fine:last-child{display:none}
 .sec h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08;max-width:22ch}
 .sec-head{display:grid;gap:10px}.sec-head h2{font-family:var(--display);font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08}
 .sec-sub{font-size:18px;color:#AEB8C1}
@@ -424,7 +428,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
     <p class="hero-sub">Before the market decides instead.</p>
     <div class="hero-cta"><a class="pill" href="#contact">Let’s talk →</a><a class="ghost-pill" href="#services">What I do</a></div>
   </div>
-  <div class="hero-foot">Narrative &amp; communications for security and tech startups, pre-seed to Series B</div>
+  <div class="hero-foot">Narrative &amp; communications for security startups</div>
 </header>
 
 <div class="wrap">
@@ -500,11 +504,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
   <section class="sec" id="contact" aria-labelledby="contact-h">
     <div class="body">
       <h2 id="contact-h">Have something complicated to explain? Let’s talk.</h2>
-      <div class="contact-row"><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><button class="btn ghost" id="copy" type="button">Copy email</button><span id="copied" class="status" aria-live="polite"></span></div>
-      <div class="cta">
-        <a class="btn ghost" href="https://www.linkedin.com/in/sara-behar">LinkedIn</a>
-        <span class="status" aria-live="polite"></span>
-      </div>
+      <div class="contact-row"><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><button class="btn ghost" id="copy" type="button">Copy email</button><a class="btn ghost" href="https://www.linkedin.com/in/sara-behar">LinkedIn</a><span id="copied" class="status" aria-live="polite"></span></div>
     </div>
   </section>
 
