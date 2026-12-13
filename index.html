@@ -85,7 +85,7 @@ p{margin:0}
 .tabs{justify-self:start;display:inline-flex;gap:4px;padding:4px;border:1px solid var(--rule);border-radius:999px;background:var(--sheet);flex-wrap:wrap}
 .tabs button{font:500 14px var(--body);border:0;background:transparent;color:var(--ink);padding:8px 16px;border-radius:999px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--paper)}
-.pitch{font-family:var(--display);font-size:clamp(19px,2vw,22px);line-height:1.5;max-width:46ch}
+.pitch{font-family:var(--body);font-weight:400;font-size:clamp(19px,1.8vw,23px);line-height:1.55;max-width:48ch;color:#C9D3D9}
 .strengths{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
 .strengths li{font-family:var(--mono);font-size:12.5px;padding:5px 11px;border-radius:4px;border:1px solid var(--rule);background:var(--sheet)}
 
@@ -211,6 +211,14 @@ p{margin:0}
 .how-k{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
 .how-i p{font-size:15px;color:#AEB8C1}
 @media (max-width:760px){.how{grid-template-columns:1fr}}
+.bring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid rgba(255,255,255,.12);border-radius:22px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.012));margin-top:10px}
+.bring-col{display:grid;gap:14px;align-content:start;padding:26px 28px}
+.bring-col+.bring-col{border-left:1px solid rgba(255,255,255,.1)}
+.bring-k{font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.bring-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bring-col li{font-size:16px;line-height:1.4;color:#E8ECEF;padding-left:16px;position:relative}
+.bring-col li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+@media (max-width:860px){.bring{grid-template-columns:1fr}.bring-col+.bring-col{border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
 .contact-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .contact-row code{font-family:var(--mono);font-size:15px;background:var(--sheet);border:1px solid var(--rule);padding:10px 14px;border-radius:6px;user-select:all}
 footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -420,7 +428,12 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
     <div class="body">
       <h2 id="lens-h">What I bring</h2>
       <p class="pitch" id="pitch"></p>
-      <ul class="strengths" id="strengths"></ul>
+      <ul class="strengths" id="strengths" hidden></ul>
+      <div class="bring">
+        <div class="bring-col"><span class="bring-k">Strategy</span><ul><li>Positioning &amp; messaging</li><li>Pivots &amp; repositioning</li><li>Brand voice for companies without one yet</li></ul></div>
+        <div class="bring-col"><span class="bring-k">Launch &amp; sales</span><ul><li>Launch content for seven companies</li><li>Website &amp; product copy</li><li>Customer &amp; sales materials</li><li>Investor &amp; pitch materials</li><li>Video scripts</li></ul></div>
+        <div class="bring-col"><span class="bring-k">Voice &amp; press</span><ul><li>Thought leadership &amp; executive ghostwriting</li><li>Press releases &amp; journalist briefings</li><li>Technical breakdowns of bugs &amp; fixes</li></ul></div>
+      </div>
     </div>
   </section>
 
