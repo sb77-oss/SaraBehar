@@ -418,13 +418,23 @@ footer .fine:last-child{display:none}
 .how-k{font-family:var(--display);font-weight:700;font-size:19px;color:#E8ECEF}
 .press,.how-i{background:none;border-radius:14px}
 @media (max-width:700px){.kicker{font-size:15px;letter-spacing:0}.hero-foot{font-size:13px;letter-spacing:0}.sec,.svc-sec{padding-block:80px 0}}
+
+.hero-title{font-weight:500;color:#8A97A3}
+a.hero-foot{text-decoration:none;color:#8A97A3;font-size:15px}a.hero-foot:hover{color:#85CED1}
+a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){a.hero-foot span{animation:none}}
+.steps{list-style:none;margin:0;padding:0}
+.steps-head h2{font-family:var(--display);font-size:clamp(24px,2.8vw,30px);font-weight:800;letter-spacing:-.02em;margin-top:28px}
+.step-n{font-family:var(--display);font-weight:800;font-size:15px;color:#07090C;background:#85CED1;width:28px;height:28px;border-radius:50%;display:grid;place-items:center}
+.mid-cta{display:flex}
 </style>
 
 <div id="site">
 <header class="hero">
   <div class="buzz" aria-hidden="true"><span style="left:0;top:0;font-size:22px">Next-generation</span><span style="left:0;top:0;font-size:24px">Cutting-edge</span><span style="left:0;top:0;font-size:26px">AI-powered</span><span style="left:0;top:0;font-size:19px">Robust</span><span style="left:0;top:0;font-size:20px">Comprehensive</span><span style="left:0;top:0;font-size:22px">Holistic</span><span style="left:0;top:0;font-size:21px">Seamless</span><span style="left:0;top:0;font-size:19px">Empower</span><span style="left:0;top:0;font-size:20px">Leverage</span><span style="left:0;top:0;font-size:18px">Harness</span><span style="left:0;top:0;font-size:21px">Unlock</span><span style="left:0;top:0;font-size:23px">Transform</span><span style="left:0;top:0;font-size:20px">Accelerate</span><span style="left:0;top:0;font-size:19px">Unparalleled</span><span style="left:0;top:0;font-size:22px">Best-in-class</span><span style="left:0;top:0;font-size:21px">Industry-leading</span><span style="left:0;top:0;font-size:20px">Future-proof</span><span style="left:0;top:0;font-size:18px">Evolving threat landscape</span><span style="left:0;top:0;font-size:19px">Full visibility</span><span style="left:0;top:0;font-size:19px">Digital transformation</span><span style="left:0;top:0;font-size:24px">Unified</span><span style="left:0;top:0;font-size:20px">Single pane of glass</span><span style="left:0;top:0;font-size:19px">End-to-end</span><span style="left:0;top:0;font-size:18px">Frictionless</span><span style="left:0;top:0;font-size:21px">Game-changing</span><span style="left:0;top:0;font-size:20px">Military-grade</span><span style="left:0;top:0;font-size:22px">AI-native</span><span style="left:0;top:0;font-size:18px">Paradigm shift</span><span style="left:0;top:0;font-size:20px">Revolutionary</span><span style="left:0;top:0;font-size:19px">Synergy</span></div>
   <div class="hero-top">
-    <span class="hero-name">Sara Behar</span>
+    <span class="hero-name">Sara Behar <span class="hero-title">· Narrative &amp; communications</span></span>
     <nav class="mini-nav" aria-label="Sections">
       <a href="#record">Track record</a><a href="#services">Services</a><a href="#desk">Edits</a><a href="#contact">Contact</a>
     </nav>
@@ -435,7 +445,7 @@ footer .fine:last-child{display:none}
     <p class="hero-sub">Before the market decides instead.</p>
     <div class="hero-cta"><a class="pill" href="#contact">Let’s talk →</a><a class="ghost-pill" href="#services">What I do</a></div>
   </div>
-  <div class="hero-foot">Narrative &amp; communications for security startups</div>
+  <a class="hero-foot" href="#record">Sixteen security startups, seven launches <span aria-hidden="true">↓</span></a>
 </header>
 
 <div class="wrap">
@@ -456,31 +466,33 @@ footer .fine:last-child{display:none}
   </section>
 
   <section class="svc-sec" id="services" aria-labelledby="svc-h">
-    <div class="sec-head"><h2 id="svc-h">What I do</h2><p class="sec-sub">For security and tech startups, pre-seed to Series B.</p></div>
+    <div class="sec-head"><h2 id="svc-h">What I do</h2><p class="sec-sub">Best fit: technical founders with a strong product and a story that isn’t landing yet, pre-seed to Series B.</p></div>
     <div class="svc-card svc-one">
       <div class="svc-opt">
         <h2>Product Marketing</h2>
         <p class="svc-lead">Make the product make sense to buyers, investors and journalists.</p>
         <ul>
-          <li><span class="svc-name">Product narrative &amp; positioning</span><span class="svc-d">Build the story behind the product, then turn it into messaging that buyers, investors and the market understand.</span></li>
-          <li><span class="svc-name">Product launches</span><span class="svc-d">Funding announcements and launches out of stealth, from messaging to press release to website copy.</span></li>
+          <li><span class="svc-name">Product narrative &amp; positioning</span><span class="svc-d">Buyers get what you do in one sentence. Investors repeat it back to you.</span></li>
+          <li><span class="svc-name">Product launches</span><span class="svc-d">Come out of stealth, or announce your round, sounding like a company, not a feature.</span></li>
         </ul>
       </div>
       <div class="svc-opt">
         <h2>Thought Leadership</h2>
         <p class="svc-lead">Get founders heard as experts, in their own voice.</p>
         <ul>
-          <li><span class="svc-name">Ghostwriting</span><span class="svc-d">Bylined articles, op-eds and LinkedIn posts, built from interviews with the founder.</span></li>
-          <li><span class="svc-name">Editing</span><span class="svc-d">Structural and line edits on decks, sites and reports, so the point lands on first read.</span></li>
-          <li><span class="svc-name">Interview &amp; speech prep</span><span class="svc-d">Talking points, Q&amp;A prep and speeches for press interviews, panels and conference stages.</span></li>
+          <li><span class="svc-name">Ghostwriting</span><span class="svc-d">Get quoted as the expert in your category, in your own voice.</span></li>
+          <li><span class="svc-name">Editing</span><span class="svc-d">Your deck, site or report lands on the first read.</span></li>
+          <li><span class="svc-name">Interview &amp; speech prep</span><span class="svc-d">Walk into the interview or onto the stage knowing exactly what you’ll say.</span></li>
         </ul>
       </div>
     </div>
-    <div class="how">
-      <div class="how-i"><span class="how-k">Fast</span><p>Quick turnaround. I work with AI the way an agency works with a team, so you get the output of a full team without the overhead.</p></div>
-      <div class="how-i"><span class="how-k">Led by me</span><p>One senior lead from brief to final. You talk to me directly, and every word goes out under my judgment.</p></div>
-      <div class="how-i"><span class="how-k">Human-edited</span><p>AI handles the volume. I decide what’s worth keeping, so nothing reads like it came off a machine.</p></div>
-    </div>
+    <div class="steps-head"><h2>How it works</h2></div>
+    <ol class="how steps">
+      <li class="how-i"><span class="step-n">1</span><span class="how-k">A call</span><p>Tell me what you’re building and where you’re stuck.</p></li>
+      <li class="how-i"><span class="step-n">2</span><span class="how-k">A first draft, fast</span><p>Positioning or copy for you to react to, not a questionnaire. AI speeds up the production. The thinking is mine.</p></li>
+      <li class="how-i"><span class="step-n">3</span><span class="how-k">We sharpen it together</span><p>Until it sounds like you on your best day. Then it ships.</p></li>
+    </ol>
+    <div class="mid-cta"><a class="pill" href="#contact">Let’s talk →</a></div>
   </section>
 
   <section class="sec desk" id="desk" data-view="marked" aria-labelledby="desk-h">
