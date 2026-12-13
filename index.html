@@ -206,6 +206,11 @@ p{margin:0}
 .press-a{font-size:15px;color:var(--muted)}
 .mail{text-decoration:none}.mail code{cursor:pointer;color:#E8ECEF;transition:border-color .2s}.mail:hover code{border-color:var(--gold)}
 .langs{margin:0;padding-left:1.1em;display:grid;gap:4px}.langs li::marker{color:var(--gold)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.how-i{display:grid;gap:8px;align-content:start;padding:22px 24px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.01))}
+.how-k{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.how-i p{font-size:15px;color:#AEB8C1}
+@media (max-width:760px){.how{grid-template-columns:1fr}}
 .contact-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .contact-row code{font-family:var(--mono);font-size:15px;background:var(--sheet);border:1px solid var(--rule);padding:10px 14px;border-radius:6px;user-select:all}
 footer{margin-top:72px;padding-top:16px;border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
@@ -403,6 +408,11 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
           <li><span class="svc-name">Interview &amp; speech prep</span><span class="svc-d">Talking points, Q&amp;A prep and speeches for press interviews, panels and conference stages.</span></li>
         </ul>
       </div>
+    </div>
+    <div class="how">
+      <div class="how-i"><span class="how-k">Fast</span><p>Quick turnaround. I work with AI the way an agency works with a team, so you get the output of a full team without the overhead.</p></div>
+      <div class="how-i"><span class="how-k">Led by me</span><p>One senior lead from brief to final. You talk to me directly, and every word goes out under my judgment.</p></div>
+      <div class="how-i"><span class="how-k">Human-edited</span><p>AI handles the volume. I decide what’s worth keeping, so nothing reads like it came off a machine.</p></div>
     </div>
   </section>
   <section class="sec" id="lens" aria-labelledby="lens-h">
