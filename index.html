@@ -394,7 +394,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 .wrap .svc-card h2{font-size:clamp(26px,2.6vw,32px);line-height:1.1}
 .press,.stats-3,#desk .edits,.desk-top{max-width:none;width:100%}
 .contact-row{gap:12px}
-footer .fine:last-child{display:none}
+footer a.fine{color:#8A97A3;text-decoration:none;border-bottom:1px solid rgba(133,206,209,.35)}footer a.fine:hover{color:#85CED1}
 .sec h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08;max-width:22ch}
 .sec-head{display:grid;gap:10px}.sec-head h2{font-family:var(--display);font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08}
 .sec-sub{font-size:18px;color:#AEB8C1}
@@ -454,7 +454,7 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
   <div class="buzz" aria-hidden="true"><span style="left:0;top:0;font-size:22px">Press releases</span><span style="left:0;top:0;font-size:24px">Website copy</span><span style="left:0;top:0;font-size:26px">Investor decks</span><span style="left:0;top:0;font-size:19px">Sales decks</span><span style="left:0;top:0;font-size:20px">Video scripts</span><span style="left:0;top:0;font-size:22px">Op-eds</span><span style="left:0;top:0;font-size:21px">LinkedIn posts</span><span style="left:0;top:0;font-size:19px">Research reports</span><span style="left:0;top:0;font-size:20px">Interview prep</span><span style="left:0;top:0;font-size:18px">Speech prep</span><span style="left:0;top:0;font-size:21px">Boilerplates</span><span style="left:0;top:0;font-size:23px">One-pagers</span><span style="left:0;top:0;font-size:20px">Battle cards</span><span style="left:0;top:0;font-size:19px">Messaging frameworks</span><span style="left:0;top:0;font-size:22px">Launch blogs</span><span style="left:0;top:0;font-size:21px">Bylined articles</span><span style="left:0;top:0;font-size:20px">Talking points</span><span style="left:0;top:0;font-size:18px">Award submissions</span><span style="left:0;top:0;font-size:19px">Case studies</span><span style="left:0;top:0;font-size:19px">Press releases</span><span style="left:0;top:0;font-size:24px">Website copy</span><span style="left:0;top:0;font-size:20px">Investor decks</span><span style="left:0;top:0;font-size:19px">Sales decks</span><span style="left:0;top:0;font-size:18px">Video scripts</span><span style="left:0;top:0;font-size:21px">Op-eds</span><span style="left:0;top:0;font-size:20px">LinkedIn posts</span><span style="left:0;top:0;font-size:22px">Research reports</span><span style="left:0;top:0;font-size:18px">Interview prep</span><span style="left:0;top:0;font-size:20px">Speech prep</span><span style="left:0;top:0;font-size:19px">Boilerplates</span></div>
   <div class="hero-top">
     <nav class="mini-nav" aria-label="Sections">
-      <a href="#desk">Edits</a><a href="#contact">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
   <div class="hero-main">
@@ -468,7 +468,7 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
 <div class="wrap">
   <section class="sec rec" id="record" aria-labelledby="rec-h">
     <div class="body">
-      <h2 id="rec-h">Sixteen companies, each with its own voice.</h2>
+      <h2 id="rec-h">I’ve done it sixteen times.</h2>
       <div class="stats stats-3">
         <div class="stat-i"><span class="num">16</span><span class="lbl">security startups</span></div>
         <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led product marketing</span></div>
@@ -477,21 +477,6 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
       <p class="pitch" id="pitch" hidden></p>
       <p class="pitch pitch-2">I know how investors read a pitch and how CISOs read a homepage. <strong>I write for both.</strong></p>
       <ul class="strengths" id="strengths" hidden></ul>
-      <a class="press-line" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/">Published in TechCrunch: “Enterprise spending on cybersecurity has changed, and vendors must adapt” →</a>
-    </div>
-  </section>
-
-  <section class="sec desk" id="desk" data-view="marked" aria-labelledby="desk-h">
-    <div class="body">
-      <div class="desk-top">
-        <h2 id="desk-h">What an edit from me looks like</h2>
-        <div class="switch" role="group" aria-label="View">
-          <button id="v-marked" aria-pressed="true" data-view="marked">Suggesting</button>
-          <button id="v-clean" aria-pressed="false" data-view="clean">Clean copy</button>
-        </div>
-      </div>
-      <div class="edits" id="edits"></div>
-      <p class="fine">Real lines from public company homepages, rewritten by me. I have no affiliation with these companies.</p>
     </div>
   </section>
 
@@ -502,7 +487,8 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
     </div>
   </section>
 
-  <footer><span class="fine">Sara Behar</span><span class="fine">sarabehar77@gmail.com</span></footer>
+  <div id="edits" hidden></div>
+  <footer><span class="fine">Sara Behar</span><a class="fine" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/">My TechCrunch column</a></footer>
 </div>
 </div>
 
