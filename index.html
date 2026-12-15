@@ -394,7 +394,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 .wrap .svc-card h2{font-size:clamp(26px,2.6vw,32px);line-height:1.1}
 .press,.stats-3,#desk .edits,.desk-top{max-width:none;width:100%}
 .contact-row{gap:12px}
-footer .fine:last-child{display:none}
+footer a.fine{color:#8A97A3;text-decoration:none;border-bottom:1px solid rgba(133,206,209,.35)}footer a.fine:hover{color:#85CED1}
 .sec h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08;max-width:22ch}
 .sec-head{display:grid;gap:10px}.sec-head h2{font-family:var(--display);font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.025em;line-height:1.08}
 .sec-sub{font-size:18px;color:#AEB8C1}
@@ -447,6 +447,8 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
 .press-line{color:#8A97A3;font-size:15px;text-decoration:none;border-bottom:1px solid rgba(133,206,209,.35);justify-self:start;width:fit-content}.press-line:hover{color:#85CED1}
 #how .steps-head h2{margin-top:0;font-size:clamp(30px,4.2vw,46px)}
 .hero .buzz span{font-family:var(--body);color:rgba(133,206,209,.6);text-decoration:none}.hero .buzz span::after{display:none}
+.hl-2{color:#85CED1}
+.wrap .rec h2{max-width:24ch}
 </style>
 
 <div id="site">
@@ -454,7 +456,7 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
   <div class="buzz" aria-hidden="true"><span style="left:0;top:0;font-size:22px">Press releases</span><span style="left:0;top:0;font-size:24px">Website copy</span><span style="left:0;top:0;font-size:26px">Investor decks</span><span style="left:0;top:0;font-size:19px">Sales decks</span><span style="left:0;top:0;font-size:20px">Video scripts</span><span style="left:0;top:0;font-size:22px">Op-eds</span><span style="left:0;top:0;font-size:21px">LinkedIn posts</span><span style="left:0;top:0;font-size:19px">Research reports</span><span style="left:0;top:0;font-size:20px">Interview prep</span><span style="left:0;top:0;font-size:18px">Speech prep</span><span style="left:0;top:0;font-size:21px">Boilerplates</span><span style="left:0;top:0;font-size:23px">One-pagers</span><span style="left:0;top:0;font-size:20px">Battle cards</span><span style="left:0;top:0;font-size:19px">Messaging frameworks</span><span style="left:0;top:0;font-size:22px">Launch blogs</span><span style="left:0;top:0;font-size:21px">Bylined articles</span><span style="left:0;top:0;font-size:20px">Talking points</span><span style="left:0;top:0;font-size:18px">Award submissions</span><span style="left:0;top:0;font-size:19px">Case studies</span><span style="left:0;top:0;font-size:19px">Press releases</span><span style="left:0;top:0;font-size:24px">Website copy</span><span style="left:0;top:0;font-size:20px">Investor decks</span><span style="left:0;top:0;font-size:19px">Sales decks</span><span style="left:0;top:0;font-size:18px">Video scripts</span><span style="left:0;top:0;font-size:21px">Op-eds</span><span style="left:0;top:0;font-size:20px">LinkedIn posts</span><span style="left:0;top:0;font-size:22px">Research reports</span><span style="left:0;top:0;font-size:18px">Interview prep</span><span style="left:0;top:0;font-size:20px">Speech prep</span><span style="left:0;top:0;font-size:19px">Boilerplates</span></div>
   <div class="hero-top">
     <nav class="mini-nav" aria-label="Sections">
-      <a href="#desk">Edits</a><a href="#contact">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
   <div class="hero-main">
@@ -462,47 +464,31 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
     <p class="hero-sub">Before the market decides instead.</p>
     <div class="hero-cta"><a class="pill" href="https://calendly.com/sarabehar77/30min" target="_blank" rel="noopener">Book a call →</a></div>
   </div>
-  <a class="hero-foot" href="#record">Sixteen security startups, seven launches <span aria-hidden="true">↓</span></a>
 </header>
 
 <div class="wrap">
   <section class="sec rec" id="record" aria-labelledby="rec-h">
     <div class="body">
-      <h2 id="rec-h">Sixteen companies, each with its own voice.</h2>
+      <h2 id="rec-h">I know how investors read a pitch and how CISOs read a homepage.<br><span class="hl-2">I write for both.</span></h2>
       <div class="stats stats-3">
         <div class="stat-i"><span class="num">16</span><span class="lbl">security startups</span></div>
         <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led product marketing</span></div>
         <div class="stat-i"><span class="num">6</span><span class="lbl">years at a cybersecurity VC firm</span></div>
       </div>
       <p class="pitch" id="pitch" hidden></p>
-      <p class="pitch pitch-2">I know how investors read a pitch and how CISOs read a homepage. <strong>I write for both.</strong></p>
       <ul class="strengths" id="strengths" hidden></ul>
-      <a class="press-line" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/">Published in TechCrunch: “Enterprise spending on cybersecurity has changed, and vendors must adapt” →</a>
-    </div>
-  </section>
-
-  <section class="sec desk" id="desk" data-view="marked" aria-labelledby="desk-h">
-    <div class="body">
-      <div class="desk-top">
-        <h2 id="desk-h">What an edit from me looks like</h2>
-        <div class="switch" role="group" aria-label="View">
-          <button id="v-marked" aria-pressed="true" data-view="marked">Suggesting</button>
-          <button id="v-clean" aria-pressed="false" data-view="clean">Clean copy</button>
-        </div>
-      </div>
-      <div class="edits" id="edits"></div>
-      <p class="fine">Real lines from public company homepages, rewritten by me. I have no affiliation with these companies.</p>
     </div>
   </section>
 
   <section class="sec" id="contact" aria-labelledby="contact-h">
     <div class="body">
-      <h2 id="contact-h">Have something complicated to explain? Let’s talk.</h2>
+      <h2 id="contact-h">Let’s set your story straight.</h2>
       <div class="contact-row"><a class="pill" href="https://calendly.com/sarabehar77/30min" target="_blank" rel="noopener">Book a 30-minute call →</a><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><button class="btn ghost" id="copy" type="button">Copy email</button><a class="btn ghost" href="https://www.linkedin.com/in/sara-behar">LinkedIn</a><span id="copied" class="status" aria-live="polite"></span></div>
     </div>
   </section>
 
-  <footer><span class="fine">Sara Behar</span><span class="fine">sarabehar77@gmail.com</span></footer>
+  <div id="edits" hidden></div>
+  <footer><span class="fine">Sara Behar</span><a class="fine" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/">My TechCrunch column</a></footer>
 </div>
 </div>
 
