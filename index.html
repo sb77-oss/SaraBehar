@@ -336,7 +336,7 @@ body.editing #site [contenteditable="true"]:focus{outline:2px solid var(--accent
 /* sleek hero */
 .hero{position:relative;overflow:hidden;isolation:isolate;margin-inline:-20px;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:26px clamp(20px,4vw,56px) 28px;background:radial-gradient(55% 55% at 10% 12%,rgba(133,206,209,.22),transparent 70%),radial-gradient(50% 50% at 92% 88%,rgba(139,61,255,.20),transparent 70%),radial-gradient(40% 40% at 85% 15%,rgba(95,169,201,.12),transparent 70%),#07090C}
 .hero>.hero-top,.hero>.hero-main,.hero>.hero-foot{position:relative;z-index:2}
-.hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap}
+.hero-top{display:flex;justify-content:flex-end;align-items:center;gap:12px 24px;flex-wrap:wrap}
 .hero-name{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#C9D6DC}
 .hero-main{align-self:center;justify-self:center;text-align:center;display:grid;justify-items:center;gap:22px;max-width:1080px;padding-block:40px}
 .kicker{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold)}
@@ -450,9 +450,8 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
 <header class="hero">
   <div class="buzz" aria-hidden="true"><span style="left:0;top:0;font-size:22px">Next-generation</span><span style="left:0;top:0;font-size:24px">Cutting-edge</span><span style="left:0;top:0;font-size:26px">AI-powered</span><span style="left:0;top:0;font-size:19px">Robust</span><span style="left:0;top:0;font-size:20px">Comprehensive</span><span style="left:0;top:0;font-size:22px">Holistic</span><span style="left:0;top:0;font-size:21px">Seamless</span><span style="left:0;top:0;font-size:19px">Empower</span><span style="left:0;top:0;font-size:20px">Leverage</span><span style="left:0;top:0;font-size:18px">Harness</span><span style="left:0;top:0;font-size:21px">Unlock</span><span style="left:0;top:0;font-size:23px">Transform</span><span style="left:0;top:0;font-size:20px">Accelerate</span><span style="left:0;top:0;font-size:19px">Unparalleled</span><span style="left:0;top:0;font-size:22px">Best-in-class</span><span style="left:0;top:0;font-size:21px">Industry-leading</span><span style="left:0;top:0;font-size:20px">Future-proof</span><span style="left:0;top:0;font-size:18px">Evolving threat landscape</span><span style="left:0;top:0;font-size:19px">Full visibility</span><span style="left:0;top:0;font-size:19px">Digital transformation</span><span style="left:0;top:0;font-size:24px">Unified</span><span style="left:0;top:0;font-size:20px">Single pane of glass</span><span style="left:0;top:0;font-size:19px">End-to-end</span><span style="left:0;top:0;font-size:18px">Frictionless</span><span style="left:0;top:0;font-size:21px">Game-changing</span><span style="left:0;top:0;font-size:20px">Military-grade</span><span style="left:0;top:0;font-size:22px">AI-native</span><span style="left:0;top:0;font-size:18px">Paradigm shift</span><span style="left:0;top:0;font-size:20px">Revolutionary</span><span style="left:0;top:0;font-size:19px">Synergy</span></div>
   <div class="hero-top">
-    <span class="hero-name">Sara Behar <span class="hero-title">· Narrative &amp; communications</span></span>
     <nav class="mini-nav" aria-label="Sections">
-      <a href="#record">Track record</a><a href="#services">Services</a><a href="#desk">Edits</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#desk">Edits</a><a href="#contact">Contact</a>
     </nav>
   </div>
   <div class="hero-main">
