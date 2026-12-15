@@ -1,0 +1,35 @@
+# Sara Behar
+
+> Sara Behar helps security founders explain what they do, before the market decides instead. She is a narrative and product marketing consultant based in Tel Aviv, working with cybersecurity startups from pre-seed to Series B.
+
+## About
+
+- Spent six years at YL Ventures, a cybersecurity venture capital firm, working closely with the founders of its portfolio companies on how to explain what they'd built.
+- Worked with 16 security startups and led product marketing for 7 product launches, from positioning to press.
+- Writes for both of a security startup's key audiences: investors reading a pitch and CISOs reading a homepage.
+- Now works with founders directly as an independent consultant.
+- Published in TechCrunch on how enterprise security spending has changed.
+
+## What she does
+
+- Product marketing: product narrative, positioning and messaging; product launches, funding announcements and coming out of stealth.
+- Thought leadership: ghostwriting, editing, and interview and speech prep for founders and executives.
+- Typical deliverables: messaging frameworks, website copy, investor decks, sales decks, one-pagers, battle cards, press releases, launch blogs, video scripts, op-eds, bylined articles, LinkedIn posts, research reports, case studies, award submissions, boilerplates, talking points, interview prep and speech prep.
+
+## Who it's for
+
+- Technical founders of security startups, pre-seed to Series B, whose product is ahead of their story.
+- Venture capital firms and their portfolio teams.
+
+## Contact
+
+- Book a 30-minute intro call: https://calendly.com/sarabehar77/30min
+- Email: sarabehar77@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sara-behar
+
+## Pages
+
+- [Home](https://sb77-oss.github.io/SaraBehar/): what she does and her track record
+- [About](https://sb77-oss.github.io/SaraBehar/about.html): background
+- [Contact](https://sb77-oss.github.io/SaraBehar/contact.html): how to get in touch
+- [TechCrunch column](https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/)
