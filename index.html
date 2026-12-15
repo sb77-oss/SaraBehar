@@ -449,6 +449,9 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
 .hero .buzz span{font-family:var(--body);color:rgba(133,206,209,.6);text-decoration:none}.hero .buzz span::after{display:none}
 .hl-2{color:#85CED1}
 .wrap .rec h2{max-width:24ch}
+.hero{min-height:min(76svh,760px)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:160px;background:linear-gradient(to bottom,rgba(7,9,12,0),#07090C);pointer-events:none;z-index:-1}
+@media (max-width:700px){.hero{min-height:auto}}
 </style>
 
 <div id="site">
@@ -483,7 +486,7 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
   <section class="sec" id="contact" aria-labelledby="contact-h">
     <div class="body">
       <h2 id="contact-h">Let’s set your story straight.</h2>
-      <div class="contact-row"><a class="pill" href="https://calendly.com/sarabehar77/30min" target="_blank" rel="noopener">Book a 30-minute call →</a><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><button class="btn ghost" id="copy" type="button">Copy email</button><a class="btn ghost" href="https://www.linkedin.com/in/sara-behar">LinkedIn</a><span id="copied" class="status" aria-live="polite"></span></div>
+      <div class="contact-row"><a class="pill" href="https://calendly.com/sarabehar77/30min" target="_blank" rel="noopener">Book a quick call →</a><a class="mail" href="mailto:sarabehar77@gmail.com"><code id="email">sarabehar77@gmail.com</code></a><a class="btn ghost" href="https://www.linkedin.com/in/sara-behar">LinkedIn</a></div>
     </div>
   </section>
 
@@ -679,7 +682,7 @@ document.querySelectorAll(".lens-row").forEach(b => b.addEventListener("click", 
 
 setLens("comms");
 
-document.getElementById("copy").addEventListener("click", () => {
+document.getElementById("copy")?.addEventListener("click", () => {
   const out = document.getElementById("copied"), node = document.getElementById("email");
   const sel = () => { const r = document.createRange(); r.selectNodeContents(node); const s = getSelection(); s.removeAllRanges(); s.addRange(r); out.textContent = "Selected. Press Ctrl+C or ⌘C."; };
   try { navigator.clipboard.writeText(node.textContent).then(() => out.textContent = "Copied", sel); } catch(_) { sel(); }
