@@ -444,6 +444,8 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
 @keyframes cutdraw{to{background-size:100% 1.5px}}
 @keyframes cutdraw-x{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes insin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.press-line{color:#8A97A3;font-size:15px;text-decoration:none;border-bottom:1px solid rgba(133,206,209,.35);justify-self:start;width:fit-content}.press-line:hover{color:#85CED1}
+#how .steps-head h2{margin-top:0;font-size:clamp(30px,4.2vw,46px)}
 </style>
 
 <div id="site">
@@ -451,14 +453,14 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
   <div class="buzz" aria-hidden="true"><span style="left:0;top:0;font-size:22px">Next-generation</span><span style="left:0;top:0;font-size:24px">Cutting-edge</span><span style="left:0;top:0;font-size:26px">AI-powered</span><span style="left:0;top:0;font-size:19px">Robust</span><span style="left:0;top:0;font-size:20px">Comprehensive</span><span style="left:0;top:0;font-size:22px">Holistic</span><span style="left:0;top:0;font-size:21px">Seamless</span><span style="left:0;top:0;font-size:19px">Empower</span><span style="left:0;top:0;font-size:20px">Leverage</span><span style="left:0;top:0;font-size:18px">Harness</span><span style="left:0;top:0;font-size:21px">Unlock</span><span style="left:0;top:0;font-size:23px">Transform</span><span style="left:0;top:0;font-size:20px">Accelerate</span><span style="left:0;top:0;font-size:19px">Unparalleled</span><span style="left:0;top:0;font-size:22px">Best-in-class</span><span style="left:0;top:0;font-size:21px">Industry-leading</span><span style="left:0;top:0;font-size:20px">Future-proof</span><span style="left:0;top:0;font-size:18px">Evolving threat landscape</span><span style="left:0;top:0;font-size:19px">Full visibility</span><span style="left:0;top:0;font-size:19px">Digital transformation</span><span style="left:0;top:0;font-size:24px">Unified</span><span style="left:0;top:0;font-size:20px">Single pane of glass</span><span style="left:0;top:0;font-size:19px">End-to-end</span><span style="left:0;top:0;font-size:18px">Frictionless</span><span style="left:0;top:0;font-size:21px">Game-changing</span><span style="left:0;top:0;font-size:20px">Military-grade</span><span style="left:0;top:0;font-size:22px">AI-native</span><span style="left:0;top:0;font-size:18px">Paradigm shift</span><span style="left:0;top:0;font-size:20px">Revolutionary</span><span style="left:0;top:0;font-size:19px">Synergy</span></div>
   <div class="hero-top">
     <nav class="mini-nav" aria-label="Sections">
-      <a href="#services">Services</a><a href="#desk">Edits</a><a href="#contact">Contact</a>
+      <a href="#how">How it works</a><a href="#desk">Edits</a><a href="#contact">Contact</a>
     </nav>
   </div>
   <div class="hero-main">
     <span class="kicker">You can do better than <s class="kick-s">buzzwords</s></span>
     <h1>I help security founders <span class="hl">explain</span> what they do.</h1>
     <p class="hero-sub">Before the market decides instead.</p>
-    <div class="hero-cta"><a class="pill" href="https://calendly.com/sarabehar77/30min" target="_blank" rel="noopener">Book a call →</a><a class="ghost-pill" href="#services">What I do</a></div>
+    <div class="hero-cta"><a class="pill" href="https://calendly.com/sarabehar77/30min" target="_blank" rel="noopener">Book a call →</a><a class="ghost-pill" href="#desk">See an edit</a></div>
   </div>
   <a class="hero-foot" href="#record">Sixteen security startups, seven launches <span aria-hidden="true">↓</span></a>
 </header>
@@ -472,33 +474,15 @@ a.hero-foot span{display:inline-block;margin-left:4px;animation:nudge 2.4s ease-
         <div class="stat-i"><span class="num">7</span><span class="lbl">launches where I led product marketing</span></div>
         <div class="stat-i"><span class="num">6</span><span class="lbl">years at a cybersecurity VC firm</span></div>
       </div>
-      <p class="pitch" id="pitch"></p>
+      <p class="pitch" id="pitch" hidden></p>
       <p class="pitch pitch-2">I know how investors read a pitch and how CISOs read a homepage. <strong>I write for both.</strong></p>
       <ul class="strengths" id="strengths" hidden></ul>
-      <a class="press" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/"><span class="press-k">Published in TechCrunch, August 2023</span><span class="press-t">Enterprise spending on cybersecurity has changed, and vendors must adapt</span><span class="press-a">Read my TechCrunch column →</span></a>
+      <a class="press-line" href="https://techcrunch.com/2023/08/14/enterprise-spending-on-cybersecurity-has-changed-and-vendors-must-adapt/">Published in TechCrunch: “Enterprise spending on cybersecurity has changed, and vendors must adapt” →</a>
     </div>
   </section>
 
-  <section class="svc-sec" id="services" aria-labelledby="svc-h">
-    <div class="sec-head"><h2 id="svc-h">What I do</h2><p class="sec-sub">Best fit: technical founders, pre-seed to Series B, whose story isn’t landing yet.</p></div>
-    <div class="svc-card svc-one">
-      <div class="svc-opt">
-        <h2>Product Marketing</h2>
-        <ul>
-          <li><span class="svc-name">Product narrative &amp; positioning</span><span class="svc-d">So your website, deck and sales team tell the same story.</span></li>
-          <li><span class="svc-name">Product launches</span><span class="svc-d">Funding rounds and stealth launches, so the coverage says what you meant.</span></li>
-        </ul>
-      </div>
-      <div class="svc-opt">
-        <h2>Thought Leadership</h2>
-        <ul>
-          <li><span class="svc-name">Ghostwriting</span><span class="svc-d">Articles and posts in the founder’s voice, so their name gets attached to an idea.</span></li>
-          <li><span class="svc-name">Editing</span><span class="svc-d">Decks, sites and reports that land on the first read.</span></li>
-          <li><span class="svc-name">Interview &amp; speech prep</span><span class="svc-d">Talking points and speeches that don’t sound scripted.</span></li>
-        </ul>
-      </div>
-    </div>
-    <div class="steps-head"><h2>How it works</h2></div>
+  <section class="svc-sec" id="how" aria-labelledby="how-h">
+    <div class="steps-head"><h2 id="how-h">How it works</h2></div>
     <ol class="how steps">
       <li class="how-i"><span class="step-n">1</span><span class="how-k">A one-hour briefing</span><p>What you’re building and where people get lost. For ghostwriting, this is the interview.</p></li>
       <li class="how-i"><span class="step-n">2</span><span class="how-k">A first draft, fast</span><p>Real copy on the page to react to.</p></li>
